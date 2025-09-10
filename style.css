@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Shadows+Into+Light&display=swap');
+
+
+
+:root {
+    --cor-lilas-escuro: #673AB7;
+    --cor-lilas-claro: #9575cd;
+    --cor-branco: #ffffff;
+}
+
+body{
+    background-color: var(--cor-lilas-claro);
+    font-family: "Shadows Into Light", cursive;
+}
+
+main {
+    
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+form {
+    background-color: var(--cor-branco);
+    width: 90%;
+    max-width: 500px;
+    min-height: 280px;
+    height: auto;
+    border-radius: 7px;
+}
+
+form>h2 {
+    color: var(--cor-lilas-escuro);
+    display: flex;
+    justify-content: center;
+}
+
+#estilizacao{
+    
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+     
+}
+
+input{
+    height: 50px;
+}
+
+select{
+    height: 50px;
+}
+
+#numeros {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    
+}
+
+.numero {
+    display: flex;
+    flex-direction: column;
+    border: 3px solid var(--cor-lilas-escuro);
+    border-radius: 7px;
+    
+}
+
+#seletor{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+#select {
+    border: 3px solid var(--cor-lilas-escuro);
+    border-radius: 7px;
+}
+
+#botao{
+display: flex;
+justify-content: center;
+}
+
+button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--cor-lilas-claro);
+    border-radius: 7px;
+    border: none;
+    height: 35px;
+    width: 80%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    color: var(--cor-branco);
+}
+
+span{
+    display: flex;
+    justify-content: center;
+}
